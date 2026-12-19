@@ -8,7 +8,7 @@ The Content Creation Kit (CCK) is how you create and upload content to ChilloutV
 
 [ :fontawesome-solid-download: Download Content Creation Kit v<span data-cck="cck4.version">…</span>](#){ .md-button .md-button--primary data-cck-href="cck4.downloadUrl" }
 
-[:octicons-book-16: Full Changelog](../changelogs/release-4.0.3/)
+[:octicons-book-16: Full Changelog](../changelogs/release-4.0.4/)
 
 ##### Download Unity for CCK 4
 
