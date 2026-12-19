@@ -8,7 +8,7 @@ The Content Creation Kit (CCK) is how you create and upload content to ChilloutV
 
 [ :fontawesome-solid-download: Download Content Creation Kit v<span data-cck="cck4.version">…</span>](#){ .md-button .md-button--primary data-cck-href="cck4.downloadUrl" }
 
-[:octicons-book-16: Full Changelog](../changelogs/preview-4.0.0/)
+[:octicons-book-16: Full Changelog](../changelogs/release-4.0.3/)
 
 ##### Download Unity for CCK 4
 
@@ -64,6 +64,9 @@ CCK 4 includes all functionality of CCK 3. You cannot have both in the same proj
 3. **Remove CCK 3.** Close Unity and delete the `ABI.CCK`, `ABI.MODS` and `ABI.QA` folders from `Assets/`. Removing the old CCK first avoids a wave of compile errors when the project opens in the new Unity version.
 4. **Upgrade Unity.** Follow [Upgrading Unity versions](#upgrading-unity-versions) below.
 5. **Import CCK 4.** Once the project opens without errors, import the CCK 4 package downloaded above.
+
+!!! tip "Making tools that hook into the CCK build?"
+    See [CCK Tooling Integration](tooling-integration.md) for the CCK 4 build pipeline and how to migrate tools from the CCK 3 build events.
 
 ## Upgrading Unity versions
 
