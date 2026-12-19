@@ -1,7 +1,7 @@
-﻿# CCK 4.0.0 Preview Release Notes
+﻿# CCK 4.0.0 Release Notes
 
 !!! info
-    Consolidation of all changes from CCK 3x for all CCK 4.0.0 previews up until preview 22. Final changelog pending full release.
+    Consolidation of all changes from CCK 3.x through the CCK 4.0.0 previews.
 
 New Control Panel, Build Pipeline, and Localization System.
 
@@ -167,7 +167,10 @@ New Control Panel, Build Pipeline, and Localization System.
 - [The pano appears to capture the scene with real time lighting despite baked lights](https://github.com/ChilloutVR-Team/ChilloutVR-Issues/issues/1833#issuecomment-3475809612)
 - [CCK prevents Unity from going to iOS Build, interfering with other SDKs](https://github.com/ChilloutVR-Team/ChilloutVR-Issues/issues/1833#issuecomment-3902266166)
 
-## Please note that this is not yet set in stone and may change during the preview releases.
+## Build Pipeline API
+
+!!! tip
+    An up-to-date version of this section is on the [CCK Tooling Integration](../tooling-integration.md) page.
 
 ### Scripting Symbol
 
@@ -301,7 +304,7 @@ public class NewBuildProcessor : CCKBuildProcessor
 
 !!! danger ":catFire: :catFire: :shiggsplosions: **NOTE-README-OR-EXPLODE:** :shiggsplosions: :catFire:  :catFire: "
     You must remove `ABI.CCK`, `ABI.MODS`, `ABI.QA`, and `CVR.CCK` folders from `Assets/` before importing.
-    This is especially required between preview releases. Things are constantly changing.
+    This is especially required when updating between CCK versions.
 
     Back up your project before importing. Report any issues to the
     [CCK 4 Megathread](https://github.com/ChilloutVR-Team/ChilloutVR-Issues/issues/1833) on our issue tracker.
