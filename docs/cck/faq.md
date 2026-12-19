@@ -8,7 +8,6 @@ You can find the most upto-date download link of our CCK here: [Setup Unity and 
 ChilloutVR is currently running on **Unity Version {{ chilloutvr.unity.nativeVersion }}**.  
 The CCK can be used with the following Unity Versions:
 
-+ **{{ cck.cck3.unity.install.version }}** ({{ cck.cck3.version }})
 + **<span data-cck="cck4.unity.version">…</span>** (v<span data-cck="cck4.version">…</span>)
 
 ### Still have more Questions?
