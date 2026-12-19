@@ -12,5 +12,6 @@ nav:
     - Lua Scripting: lua
     - Shader Globals: shader-globals.md
     - Validations: validations.md
+    - Tooling Integration: tooling-integration.md
     - FAQ: faq.md
     - Changelogs: changelogs
