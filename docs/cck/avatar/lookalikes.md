@@ -1,7 +1,8 @@
 # Lookalikes
-A Lookalike is a lightweight version of your avatar, generated on our servers from the avatar you upload. It is a static
-model of your default [AAS](../components/cvr-avatar.md#advanced-avatar-setting) profile that moves with your humanoid
-rig. It needs no setup in the CCK.
+A Lookalike is a lightweight, performant version of your avatar, generated on our servers. It needs no setup in the CCK.
+
+All avatars get a Lookalike by default. You can [turn it off](#show-my-lookalike-to-others) for each of your avatars, in
+game or on the Community Hub.
 
 Other players see your Lookalike when your avatar is still downloading, distance-hidden, blocked by their content filter
 or not available on their platform. It is not shown to players who hid your avatar themselves, or who block one of its
@@ -13,8 +14,8 @@ or not available on their platform. It is not shown to players who hid your avat
 </figure>
 
 ## Lookalike Settings
-In game, open the details of an avatar you uploaded and click **Lookalike**. The same settings are on the page of your
-avatar on the [Community Hub](https://hub.chilloutvr.net/).
+In game, open the details of an avatar **you uploaded** and click **Lookalike**. The same settings are on the page of
+your avatar on the [Community Hub](https://hub.chilloutvr.net/).
 
 ![Lookalike menu in game](images/lookalikes/lookalike-menu.png)
 
@@ -36,19 +37,17 @@ Queues a new bake. Only available after uploading a new version of your avatar.
 
 ## Baking
 The first upload of an avatar is baked automatically. Updates are not, so request a new bake on the Hub if you changed
-how your avatar looks. Avatars from before Lookalikes were added are baked the next time someone wears them.
+how your avatar looks. If your avatar fails to bake, other players see the default fallback instead.
 
 Lookalikes are baked from the PC version of your avatar, so you need to upload one to get a Lookalike. Players on Android
 see the Lookalike if your avatar has no Android version.
-
-Generic avatars are baked as well, but their Lookalike stays in the default pose.
 
 Your avatar has to be processed by our servers before it can be baked. If you uploaded an update and the Hub does not let
 you request a bake, wear the avatar in game first.
 
 !!! warning
-    Your default AAS profile should always be fine to bake. We may have to rebake Lookalikes when we update the baker,
-    and that always uses the latest version of your avatar.
+    Your default [AAS](../components/cvr-avatar.md#advanced-avatar-setting) profile should always be fine to bake. We may
+    have to rebake Lookalikes when we update the baker, and that always uses the latest version of your avatar.
 
 ## Limitations
 The baker renders your avatar from many angles, removes every triangle that was never visible and bakes the rest to a
@@ -67,11 +66,23 @@ There is currently no way to change how your avatar is baked. If the result is n
 
 ## FAQ
 
+??? question "Do I need to update my old avatars to get a Lookalike?"
+    No. Avatars from before Lookalikes were added are baked the next time someone wears them.
+
+??? question "What do I do if my avatar fails to bake?"
+    Contact us at [team@chilloutvr.net](mailto:team@chilloutvr.net) and we can look into it.
+
 ??? question "Does my Lookalike have to be SFW?"
     Yes. If your default AAS profile is not SFW, change it before you upload the avatar. If it was already baked, turn the
     Lookalike off, upload a fixed version and request a new bake.
 
     We disable unsuitable Lookalikes when we come across them or when they are reported to us.
 
+??? question "Does my generic avatar bake?"
+    Yes. Generic avatars will also bake.
+
 ??? question "Can I choose whose Lookalikes I see?"
     Yes, with **Show Lookalikes for** in the Content Filters settings. You can set it to Nobody, Friends or Everyone.
+
+    You can also force a player into their Lookalike on your end. Select them in the quick menu and set
+    **Avatar Visibility** to **Lookalike**.
