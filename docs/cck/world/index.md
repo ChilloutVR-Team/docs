@@ -15,5 +15,7 @@ Props use these required components to define asset info and behaviour and setti
 - [CCK State Behaviours](world-component-whitelist.md#cck-state-behaviours)
 - [Unity Components](world-component-whitelist.md#unity-components)
 - [Third Party Assets](world-component-whitelist.md#third-party-assets)
+- [Deprecated Components](world-component-whitelist.md#deprecated-components)
+- [Removed Components](world-component-whitelist.md#removed-components)
 
 For any questions, refer to the [FAQ](../faq.md) for help.
