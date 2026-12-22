@@ -8,6 +8,10 @@ These are called Core Parameters, for more information you can check [Here](anim
 ## Face Tracking
 Avatars allow for full face tracking from external devices using some components and [setup](face-tracking.md).
 
+## Lookalikes
+Every avatar gets a [Lookalike](lookalikes.md), a lightweight version of the avatar that other players see when
+they can't see the original.
+
 ## Required Components
 Avatars use these required components to define asset info and behaviour and settings.
 !!! note
