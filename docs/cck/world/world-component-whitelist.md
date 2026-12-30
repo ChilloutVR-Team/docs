@@ -232,13 +232,6 @@ If you are using a different version of the asset, it may not work as expected.
     If an asset is updated by the original developer, functionality may change or break, or may become unobtainable.
     Be aware that we may lock or freeze versions as needed.
 
-#### [Amplify Impostors Module](https://assetstore.unity.com/packages/vfx/shaders/the-vegetation-engine-amplify-impostors-module-189099)
-Combine the power of [Vegetation Engine](https://assetstore.unity.com/packages/tools/utilities/the-vegetation-engine-159647)
-with the power of the optimized impostors provided by
-[Amplify Impostors](https://assetstore.unity.com/packages/tools/utilities/amplify-impostors-119877)! The Amplify
-Impostors Module includes presets and runtime shaders for perfect baking with Standard, Universal, and HD pipelines,
-while the seasons, overlay, wetness, wind, and interaction remain dynamic!
-
 ### [Azure[Sky] Dynamic Skybox](https://assetstore.unity.com/packages/tools/particles-effects/azure-sky-dynamic-skybox-36050)
 Azure[Sky] Dynamic Skybox is a complete and robust sky system that will raise your project to another level.
 
@@ -252,9 +245,6 @@ Dynamic Bone applies physics to character's bones or joints. With simple setup, 
 - **Dynamic Bone Collider:** Adds a collider that collides/interacts with dynamic bones.
 - **Dynamic Bone Collider Base:** Base class for dynamic bone colliders
 - **Dynamic Bone Plane Collider:** Adds a collider plane that collides with dynamic bones.
-
-### [Dynamic Cloud System](https://assetstore.unity.com/packages/tools/particles-effects/dynamic-cloud-system-91941)
-Realistic, dynamic clouds.
 
 ### [Magica Cloth 2](https://assetstore.unity.com/packages/tools/physics/magica-cloth-2-242307)
 MagicaCloth2 is a cloth simulation system that can be used with both Transform and Mesh. With this asset you can swing anything on your character!
@@ -272,10 +262,6 @@ and gradients.
 Post-processing is a generic term for a full-screen image processing effect that occurs after the camera draws the scene
 but before the scene is rendered on the screen. Post-processing can drastically improve the visuals of your product with
 little setup time.
-
-### [R.A.M - River Auto Material](https://assetstore.unity.com/packages/tools/terrain/r-a-m-river-auto-material-101205)
-RAM pack gives you ability to create very advanced river and lakes with flowmap, river bed shapes and textures on it
-automatically.
 
 ### [RootMotion - FinalIK](https://assetstore.unity.com/packages/tools/animation/final-ik-14290)
 The final Inverse Kinematics solution for Unity.
@@ -354,17 +340,15 @@ Advanced spatial audio soution made by Valve Software. Allows for realtime sound
 ## Deprecated Components
 
 !!! warning
-    The following components or assets are deprecated from the Unity Asset Store and should not be used in new projects. 
+    The following components or assets are deprecated and should not be used in new projects. 
     You may be able to obtain them if you purchased them before, but they are no longer maintained or recommended for use.
     These assets may be removed in future versions of ChilloutVR.
 
-### [Beautify](https://assetstore.unity.com/packages/vfx/shaders/fullscreen-camera-effects/beautify-2-163949)
-Beautify 2 is a full-screen image post-processing effect that improves the image quality in real time producing incredibly
-crisp and vivid scenes.
+### [AQUAS 2020](https://assetstore.unity.com/packages/tools/particles-effects/aquas-2020-138749)
+AQUAS 2020 is a water system with reflections, caustics, and underwater effects.
 
-### [Gaia 2 - Terrain & Scene Generator](https://assetstore.unity.com/packages/tools/terrain/gaia-2-terrain-scene-generator-42618)
-Gaia 2, the all-in-one landscape, terrain and scene generation system for Unity that allows you to create stunning
-mobile, vr, desktop and console scenes in minutes.
+!!! warning
+    New uploads using AQUAS 2020 will be blocked in a future update.
 
 ### [Magica Cloth](https://assetstore.unity.com/packages/tools/physics/magica-cloth-160144)
 
@@ -386,14 +370,44 @@ mobile, vr, desktop and console scenes in minutes.
 The Vegetation Engine is a set of highly optimized vegetation shaders and tools designed to unify any vegetation asset
 from the Unity Asset Store, Megascans, Speedtree, Tree Creator, and more, or custom vegetation.
 
+!!! warning
+    New uploads using The Vegetation Engine will be blocked in a future update.
+
+#### [Amplify Impostors Module](https://assetstore.unity.com/packages/vfx/shaders/the-vegetation-engine-amplify-impostors-module-189099)
+Combine the power of [Vegetation Engine](https://assetstore.unity.com/packages/tools/utilities/the-vegetation-engine-159647)
+with the power of the optimized impostors provided by
+[Amplify Impostors](https://assetstore.unity.com/packages/tools/utilities/amplify-impostors-119877)! The Amplify
+Impostors Module includes presets and runtime shaders for perfect baking with Standard, Universal, and HD pipelines,
+while the seasons, overlay, wetness, wind, and interaction remain dynamic!
+
 #### [Terrain Details Module](https://assetstore.unity.com/packages/vfx/shaders/the-vegetation-engine-terrain-details-module-178485)
 Terrain Details Module brings the features from the Vegetation Engine to the terrain details shaders. Enable high-quality
 wind, interaction, tinting, snow, leaves amount, and distance fade for your grass and flower details!
 
-### [Terrain Elements Module](https://assetstore.unity.com/packages/vfx/shaders/the-vegetation-engine-terrain-elements-module-181731)
+#### [Terrain Elements Module](https://assetstore.unity.com/packages/vfx/shaders/the-vegetation-engine-terrain-elements-module-181731)
 Terrain Elements Module is a set of element shaders designed to control the vegetation color, size, overlay, leaves,
 wetness, and wind power for each individual painted terrain layer, based on splat maps.
 
 ### [Vegetation Studio Pro](https://assetstore.unity.com/packages/tools/terrain/vegetation-studio-pro-131835)
 Vegetation Studio Pro is a vegetation placement and rendering system designed to replace the standard tree and detail
 system in the Unity terrain component. It can also spawn and render vegetation on standard unity meshes.
+
+!!! warning
+    New uploads using Vegetation Studio Pro will be blocked in a future update.
+
+## Removed Components
+
+!!! warning
+    The following assets were removed from ChilloutVR in 2026.5.0 and can no longer be used in worlds.
+    Their components do not work in game, including in worlds uploaded before the removal.
+
+- Beautify
+- Cinemachine
+- Colorful Vegetation System
+- Dynamic Cloud System
+- Dynamic Fog & Mist
+- Gaia 2
+- Legacy Image Effects
+- Mesh Baker
+- SALSA
+- Volumetric Fog & Mist
